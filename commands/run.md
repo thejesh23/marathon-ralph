@@ -1,6 +1,6 @@
 ---
 description: Run autonomous marathon development - resume existing or start new from specification
-argument-hint: [--force] [--spec-file <path> | <path>]
+argument-hint: "[--force] [--spec-file <path> | <path>]"
 allowed-tools: ["Read", "Write", "Bash", "Glob", "Agent"]
 ---
 
